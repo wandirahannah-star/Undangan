@@ -3,24 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Undangan Pernikahan Digital</title>
+    <title>Undangan Pernikahan Digital - Black & Gold Edition</title>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Sacramento&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 
     <style>
-        /* Desain Dasar */
+        /* Desain Dasar Tema Gelap */
         html {
             scroll-behavior: smooth;
         }
         body {
             margin: 0;
             padding: 0;
-            font-family: 'Cormorant Garamond', serif;
-            background-color: #fcfbf7;
-            color: #333333;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0b0b0b; /* Hitam pekat mewah */
+            color: #e0e0e0;
             text-align: center;
         }
 
@@ -30,128 +30,160 @@
             justify-content: center;
             align-items: center;
             min-height: 100vh;
-            background: #fdfcf9;
-        }
-        .cover-container {
-            max-width: 500px;
-            width: 90%;
-            padding: 40px 20px;
-            background: #ffffff;
-            border: 1px solid #e8e4db;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
-            border-radius: 8px;
+            background: radial-gradient(circle, #1a1a1a 0%, #0a0a0a 100%);
+            padding: 20px;
             box-sizing: border-box;
         }
+        .cover-container {
+            max-width: 450px;
+            width: 100%;
+            padding: 50px 24px;
+            background: #111111;
+            border: 2px solid #d4af37; /* Bingkai Emas */
+            box-shadow: 0 0 35px rgba(212, 175, 55, 0.15);
+            border-radius: 4px;
+            box-sizing: border-box;
+            position: relative;
+        }
+        
+        /* Ornamen Sudut Mewah */
+        .cover-container::before {
+            content: "";
+            position: absolute;
+            top: 10px; left: 10px; right: 10px; bottom: 10px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            pointer-events: none;
+        }
+
         .wedding-title {
-            font-family: 'Sacramento', cursive;
-            font-size: 3.5rem;
-            color: #b8926a;
-            margin: 10px 0;
+            font-family: 'Great Vibes', cursive;
+            font-size: 4rem;
+            color: #d4af37; /* Warna Emas Murni */
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+            margin: 15px 0;
         }
         .sub-title {
-            font-size: 1.1rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: #8c8c8c;
+            font-family: 'Cinzel', serif;
+            font-size: 1rem;
+            letter-spacing: 4px;
+            color: #aa9144;
             margin-bottom: 40px;
         }
         .recipient-box {
             margin: 40px 0;
-            padding: 20px;
-            background-color: #faf9f5;
-            border-radius: 6px;
-            border: 1px dashed #d1c9bc;
+            padding: 24px;
+            background-color: #161616;
+            border-radius: 4px;
+            border: 1px solid rgba(212, 175, 55, 0.4);
         }
         .recipient-label {
-            font-size: 1rem;
-            font-style: italic;
-            color: #7a7a7a;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            color: #8c8c8c;
+            text-transform: uppercase;
         }
         .recipient-name {
-            font-size: 1.8rem;
+            font-family: 'Cinzel', serif;
+            font-size: 1.6rem;
             font-weight: 600;
-            color: #4a4a4a;
-            margin: 10px 0;
+            color: #ffffff;
+            margin: 12px 0;
+            text-shadow: 0 0 5px rgba(255,255,255,0.2);
         }
         .btn-open {
             display: inline-block;
-            padding: 12px 30px;
-            background-color: #b8926a;
-            color: #ffffff;
+            padding: 14px 35px;
+            background: linear-gradient(135deg, #d4af37 0%, #aa9144 100%);
+            color: #000000;
             text-decoration: none;
-            font-size: 1rem;
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            font-size: 0.9rem;
             letter-spacing: 2px;
             text-transform: uppercase;
-            border-radius: 4px;
+            border-radius: 2px;
             cursor: pointer;
-            box-shadow: 0 4px 15px rgba(184, 146, 106, 0.2);
+            box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
             border: none;
-            font-family: 'Cormorant Garamond', serif;
+            transition: all 0.3s ease;
+        }
+        .btn-open:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(212, 175, 55, 0.5);
         }
 
         /* --- SECTION 2: ISI UNDANGAN --- */
         .main-content {
-            max-width: 600px;
+            max-width: 550px;
             margin: 0 auto;
-            padding: 60px 20px;
-            background: #ffffff;
-            box-shadow: 0 0 20px rgba(0,0,0,0.02);
+            padding: 40px 20px;
+            background: #0f0f0f;
         }
         .section-padding {
-            padding: 40px 0;
-            border-bottom: 1px solid #f2eee6;
+            padding: 60px 20px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+            background: #121212;
+            margin-bottom: 25px;
+            border-radius: 4px;
+            border: 1px solid rgba(212, 175, 55, 0.1);
         }
         .section-padding:last-child {
             border-bottom: none;
         }
         .couple-name {
-            font-size: 2.2rem;
+            font-family: 'Cinzel', serif;
+            font-size: 2rem;
             font-weight: 600;
-            color: #b8926a;
-            margin: 5px 0;
+            color: #d4af37;
+            margin: 10px 0;
+            letter-spacing: 1px;
         }
         .parent-name {
-            font-size: 1.1rem;
-            color: #777777;
-            font-style: italic;
+            font-size: 0.9rem;
+            color: #aaaaaa;
+            margin-top: 5px;
+            letter-spacing: 0.5px;
         }
         .ampersand {
-            font-family: 'Sacramento', cursive;
-            font-size: 3rem;
-            color: #b8926a;
-            margin: 10px 0;
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.5rem;
+            color: #aa9144;
+            margin: 15px 0;
         }
         .event-card {
-            background: #faf9f5;
-            padding: 30px 20px;
-            border-radius: 8px;
-            margin: 20px 0;
-            border: 1px solid #e8e4db;
+            background: #161616;
+            padding: 35px 20px;
+            border-radius: 4px;
+            margin: 25px 0;
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            position: relative;
         }
         .event-title {
-            font-size: 1.6rem;
+            font-family: 'Cinzel', serif;
+            font-size: 1.4rem;
             font-weight: 600;
-            color: #4a4a4a;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 15px;
+            color: #d4af37;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
         }
         .maps-button {
             display: inline-block;
-            margin-top: 15px;
-            padding: 8px 20px;
-            border: 1px solid #b8926a;
-            color: #b8926a;
+            margin-top: 20px;
+            padding: 10px 25px;
+            border: 1px solid #d4af37;
+            color: #d4af37;
             text-decoration: none;
-            border-radius: 4px;
-            font-size: 0.9rem;
-            text-transform: uppercase;
+            border-radius: 2px;
+            font-size: 0.85rem;
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
             letter-spacing: 1px;
             transition: all 0.3s;
+            background: transparent;
         }
         .maps-button:hover {
-            background: #b8926a;
-            color: #ffffff;
+            background: #d4af37;
+            color: #000000;
         }
 
         /* Kontrol Musik */
@@ -159,8 +191,8 @@
             position: fixed;
             bottom: 20px;
             right: 20px;
-            background: rgba(184, 146, 106, 0.9);
-            color: white;
+            background: #d4af37;
+            color: #000000;
             width: 45px;
             height: 45px;
             border-radius: 50%;
@@ -168,7 +200,7 @@
             justify-content: center;
             align-items: center;
             cursor: pointer;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
             z-index: 1000;
             font-size: 1.2rem;
         }
@@ -176,88 +208,93 @@
 </head>
 <body>
 
-    <!-- Tombol Musik (Muncul melayang setelah undangan dibuka) -->
+    <!-- Tombol Musik Melayang -->
     <div id="musicBtn" class="music-control" style="display: none;" onclick="toggleMusic()">🎵</div>
     
-    <!-- GANTI LINK AUDIO DI BAWAH INI DENGAN MUSIK PILIHANMU (.mp3) -->
+    <!-- AUDIO BACKGROUND (Ganti link .mp3 ini jika ada lagu sendiri) -->
     <audio id="bgMusic" loop>
-        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
     </audio>
 
-    <!-- --- HALAMAN SAMPUL --- -->
+    <!-- --- SECTION 1: HALAMAN SAMPUL --- -->
     <section class="cover-section" id="cover">
         <div class="cover-container">
-            <p style="letter-spacing: 2px; text-transform: uppercase; font-size: 0.9rem; color: #8c8c8c;">The Wedding Of</p>
+            <p style="letter-spacing: 3px; text-transform: uppercase; font-size: 0.8rem; color: #aa9144; font-family: 'Cinzel', serif;">The Wedding Of</p>
+            
+            <!-- Silakan Ganti Nama Panggilan Pasangan di Sini -->
             <h1 class="wedding-title">Jian & Epi</h1> 
+            
             <div class="sub-title">Save The Date</div>
 
             <div class="recipient-box">
                 <div class="recipient-label">Kepada Yth. Bapak/Ibu/Saudara/i:</div>
                 <h2 id="nama-tamu" class="recipient-name">Nama Tamu</h2>
-                <div class="recipient-label" style="margin-top: 5px;">Di Tempat</div>
+                <div class="recipient-label" style="margin-top: 8px;">Di Tempat</div>
             </div>
 
             <button class="btn-open" onclick="bukaUndangan()">Buka Undangan</button>
         </div>
     </section>
 
-    <!-- --- ISI UNDANGAN --- -->
+    <!-- --- SECTION 2: ISI UNDANGAN --- -->
     <div class="main-content" id="isi-undangan">
         
-        <!-- Bagian Pembuka/Mempelai -->
+        <!-- Bagian Pembuka & Mempelai -->
         <section class="section-padding">
-            <p style="font-style: italic;">Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
-            <p>Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan acara pernikahan kami:</p>
+            <p style="font-style: italic; color: #aa9144; font-size: 0.9rem; letter-spacing: 1px;">Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
+            <p style="font-size: 0.95rem; line-height: 1.6; color: #cccccc; margin: 20px 0;">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan acara pernikahan kami:</p>
             
             <div style="margin: 40px 0;">
-                <h2 class="couple-name">Jian Ahmad</h2>
+                <!-- Nama Mempelai Pria -->
+                <h2 class="couple-name">Jian Ahmad, S.T.</h2>
                 <p class="parent-name">Putra dari Bapak Fulan & Ibu Fulanah</p>
                 
                 <div class="ampersand">&</div>
                 
-                <h2 class="couple-name">Epi Rahmawati</h2>
+                <!-- Nama Mempelai Wanita -->
+                <h2 class="couple-name">Epi Rahmawati, S.Pds.</h2>
                 <p class="parent-name">Putri dari Bapak Polan & Ibu Polanah</p>
             </div>
         </section>
 
         <!-- Bagian Waktu & Lokasi Acara -->
         <section class="section-padding">
-            <h2 style="font-family: 'Sacramento', cursive; font-size: 3rem; color: #b8926a; margin-bottom: 10px;">Rangkaian Acara</h2>
-            <p style="margin-bottom: 30px;">Insya Allah acara akan dilaksanakan pada:</p>
+            <h2 style="font-family: 'Great Vibes', cursive; font-size: 3.5rem; color: #d4af37; margin-bottom: 5px;">The Wedding Event</h2>
+            <p style="color: #8c8c8c; font-size: 0.9rem; letter-spacing: 1px; margin-bottom: 35px;">RANGKAIAN ACARA PERNIKAHAN</p>
 
-            <!-- Akad Nikah -->
+            <!-- Card Akad Nikah -->
             <div class="event-card">
                 <div class="event-title">Akad Nikah</div>
-                <p><strong>Minggu, 12 Juli 2026</strong></p>
-                <p>Pukul 08.00 - 10.00 WIB</p>
-                <p>Alamat Gedung Pernikahan, Jl. Contoh No. 123, Kota Bandung</p>
+                <p style="color: #ffffff; font-size: 1.1rem;"><strong>Minggu, 12 Juli 2026</strong></p>
+                <p style="color: #cccccc;">Pukul 08.00 - 10.00 WIB</p>
+                <p style="color: #999999; font-size: 0.9rem; line-height: 1.5; margin-top: 15px;">Gedung Grand Luxury Hall, Jl. Kemewahan No. 88, Kota Bandung</p>
             </div>
 
-            <!-- Resepsi -->
+            <!-- Card Resepsi -->
             <div class="event-card">
                 <div class="event-title">Resepsi</div>
-                <p><strong>Minggu, 12 Juli 2026</strong></p>
-                <p>Pukul 11.00 - 16.00 WIB</p>
-                <p>Alamat Gedung Pernikahan, Jl. Contoh No. 123, Kota Bandung</p>
+                <p style="color: #ffffff; font-size: 1.1rem;"><strong>Minggu, 12 Juli 2026</strong></p>
+                <p style="color: #cccccc;">Pukul 11.00 - 16.00 WIB</p>
+                <p style="color: #999999; font-size: 0.9rem; line-height: 1.5; margin-top: 15px;">Gedung Grand Luxury Hall, Jl. Kemewahan No. 88, Kota Bandung</p>
                 
-                <!-- GANTI LINK GOOGLE MAPS DI BAWAH INI -->
-                <a href="https://maps.google.com" target="_blank" class="maps-button">📍 Lihat Lokasi Maps</a>
+                <!-- GANTI LINK GOOGLE MAPS DI SINI -->
+                <a href="https://maps.google.com" target="_blank" class="maps-button">📍 Buka Peta Lokasi</a>
             </div>
         </section>
 
         <!-- Bagian Penutup -->
         <section class="section-padding">
-            <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kedua mempelai.</p>
-            <p style="font-style: italic; margin-top: 30px;">Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+            <p style="font-size: 0.95rem; line-height: 1.6; color: #cccccc;">Ungkapan terima kasih yang tulus dari kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu bagi keluarga baru kami.</p>
+            <p style="font-style: italic; color: #aa9144; font-size: 0.9rem; margin-top: 30px;">Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
             
-            <h2 class="wedding-title" style="font-size: 2.5rem; margin-top: 40px;">Kami Yang Berbahagia,<br>Jian & Epi</h2>
+            <h2 class="wedding-title" style="font-size: 2.5rem; margin-top: 45px;">Jian & Epi</h2>
         </section>
         
     </div>
 
     <!-- JavaScript Logika Interaktif -->
     <script>
-        // 1. Menangkap parameter nama tamu dari URL
+        // 1. Ambil Nama Tamu dari Parameter Link URL (?to=Nama+Tamu)
         const urlParams = new URLSearchParams(window.location.search);
         const namaTamu = urlParams.get('to');
         if (namaTamu) {
@@ -266,22 +303,17 @@
             document.getElementById('nama-tamu').innerText = "Tamu Undangan";
         }
 
-        // 2. Fungsi Tombol Buka Undangan
+        // 2. Logika Tombol Buka Undangan & Putar Musik
         const audio = document.getElementById('bgMusic');
         const musicBtn = document.getElementById('musicBtn');
 
         function bukaUndangan() {
-            // Scroll otomatis ke bagian isi undangan
             document.getElementById('isi-undangan').scrollIntoView({ behavior: 'smooth' });
-            
-            // Tampilkan tombol musik melayang
             musicBtn.style.display = 'flex';
-            
-            // Putar musik otomatis (diperbolehkan browser karena dipicu klik user)
             audio.play();
         }
 
-        // 3. Fungsi Hidup/Matikan Musik Manuel
+        // 3. Logika Hidup/Matikan Musik Secara Manual
         function toggleMusic() {
             if (audio.paused) {
                 audio.play();
@@ -294,4 +326,4 @@
     </script>
 
 </body>
-  </html>
+    </html>   
